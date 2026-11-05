@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://www.nessfurniture.cn/sitemap.xml
+Sitemap: https://zhulion049-hub.github.io/ness-furniture-site/sitemap.xml
